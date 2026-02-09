@@ -1,0 +1,23 @@
+header{
+	display: flex;
+	justify-content: center;
+	flex-direction: column;
+	align-items: center;
+	background-color: pink;
+}
+
+li{
+	display: flex;
+	flex-direction: row;
+}
+h1,h2{
+	animation-name:animation;
+	animation-duration:3s;
+	animation-iteration-count:infinite;
+}
+ @keyframes animation{
+	 25% {color:pink;}
+	 50% {color:blue;}
+	 75% {color:orange;}
+	 100% {color:red;}
+ }
